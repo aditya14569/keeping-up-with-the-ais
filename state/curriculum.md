@@ -82,7 +82,7 @@ Rules for the daily run:
 - [x] Data poisoning and backdoors in fine-tuning: Issue #59 (2026-11-27)
 - [x] Multi-agent systems: coordinators vs peer teams: Issue #60 (2026-11-28)
 - [x] Robot foundation models: from language models to robot arms: Issue #61 (2026-11-29)
-- [ ] Memory for LLMs: latent memory tokens vs RAG vs long context
+- [x] Memory for LLMs: latent memory tokens vs RAG vs long context: Issue #62 (2026-11-30)
 - [ ] Embeddings and vector search, revisited: multimodal embeddings
 - [ ] Hybrid models: state-space layers (Mamba) mixed with attention
 - [ ] Inference serving: prefill vs decode, batching and disaggregation
