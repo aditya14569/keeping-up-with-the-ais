@@ -83,7 +83,7 @@ Rules for the daily run:
 - [x] Multi-agent systems: coordinators vs peer teams: Issue #60 (2026-11-28)
 - [x] Robot foundation models: from language models to robot arms: Issue #61 (2026-11-29)
 - [x] Memory for LLMs: latent memory tokens vs RAG vs long context: Issue #62 (2026-11-30)
-- [ ] Embeddings and vector search, revisited: multimodal embeddings
+- [x] Embeddings and vector search, revisited: multimodal embeddings: Issue #63 (2026-12-01)
 - [ ] Hybrid models: state-space layers (Mamba) mixed with attention
 - [ ] Inference serving: prefill vs decode, batching and disaggregation
 - [ ] Quantisation formats: FP8, NVFP4 and MXFP8 explained
