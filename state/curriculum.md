@@ -84,7 +84,7 @@ Rules for the daily run:
 - [x] Robot foundation models: from language models to robot arms: Issue #61 (2026-11-29)
 - [x] Memory for LLMs: latent memory tokens vs RAG vs long context: Issue #62 (2026-11-30)
 - [x] Embeddings and vector search, revisited: multimodal embeddings: Issue #63 (2026-12-01)
-- [ ] Hybrid models: state-space layers (Mamba) mixed with attention
+- [x] Hybrid models: state-space layers (Mamba) mixed with attention: Issue #64 (2026-12-02)
 - [ ] Inference serving: prefill vs decode, batching and disaggregation
 - [ ] Quantisation formats: FP8, NVFP4 and MXFP8 explained
 - [ ] Formal verification with AI: Lean proofs and verified code
@@ -93,3 +93,20 @@ Rules for the daily run:
 - [ ] Agent payments and agentic commerce: tokenised cards and approvals
 - [ ] Cost control for AI apps: budgets, caching and spend limits
 - [ ] Evaluating agents: long-horizon benchmarks and hidden verifiers
+
+## Module 9: Shipping AI products and the wider ecosystem
+- [ ] Mixture-of-experts serving: experts, routing and why active parameters matter
+- [ ] Speculative decoding: draft models and multi-token prediction
+- [ ] Post-quantum cryptography for developers: ML-KEM, hybrids and crypto agility
+- [ ] Model routers and decision models: sending each task to the right model
+- [ ] Open-weight licences explained: Apache, Llama-style and custom terms
+- [ ] On-device AI: small models, NPUs and usage limits on phones
+- [ ] Guardrails as code: policy engines and automated reasoning for agents
+- [ ] Agent identity and permissions: scoped credentials and least privilege
+- [ ] Prompt caching deep dive: TTLs, cache breakpoints and cost maths
+- [ ] Long-context evaluation: needle tests, RULER and HELMET
+- [ ] AI for data analytics: text-to-SQL and semantic layers
+- [ ] Synthetic data: generating training data and its pitfalls
+- [ ] Distillation: teaching small models from big ones, and the rules around it
+- [ ] Watermarking and provenance for AI content: C2PA and SynthID
+- [ ] AI and publishers: licensing deals, attribution and answer engines
