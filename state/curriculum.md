@@ -85,7 +85,7 @@ Rules for the daily run:
 - [x] Memory for LLMs: latent memory tokens vs RAG vs long context: Issue #62 (2026-11-30)
 - [x] Embeddings and vector search, revisited: multimodal embeddings: Issue #63 (2026-12-01)
 - [x] Hybrid models: state-space layers (Mamba) mixed with attention: Issue #64 (2026-12-02)
-- [ ] Inference serving: prefill vs decode, batching and disaggregation
+- [x] Inference serving: prefill vs decode, batching and disaggregation: Issue #65 (2026-12-03)
 - [ ] Quantisation formats: FP8, NVFP4 and MXFP8 explained
 - [ ] Formal verification with AI: Lean proofs and verified code
 - [ ] AI chips beyond GPUs: TPUs, Trainium and custom silicon
