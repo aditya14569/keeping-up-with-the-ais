@@ -87,7 +87,7 @@ Rules for the daily run:
 - [x] Hybrid models: state-space layers (Mamba) mixed with attention: Issue #64 (2026-12-02)
 - [x] Inference serving: prefill vs decode, batching and disaggregation: Issue #65 (2026-12-03)
 - [x] Quantisation formats: FP8, NVFP4 and MXFP8 explained: Issue #66 (2026-12-04)
-- [ ] Formal verification with AI: Lean proofs and verified code
+- [x] Formal verification with AI: Lean proofs and verified code: Issue #67 (2026-12-05)
 - [ ] AI chips beyond GPUs: TPUs, Trainium and custom silicon
 - [ ] Export controls and the AI chip supply chain
 - [ ] Agent payments and agentic commerce: tokenised cards and approvals
