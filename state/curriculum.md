@@ -88,7 +88,7 @@ Rules for the daily run:
 - [x] Inference serving: prefill vs decode, batching and disaggregation: Issue #65 (2026-12-03)
 - [x] Quantisation formats: FP8, NVFP4 and MXFP8 explained: Issue #66 (2026-12-04)
 - [x] Formal verification with AI: Lean proofs and verified code: Issue #67 (2026-12-05)
-- [ ] AI chips beyond GPUs: TPUs, Trainium and custom silicon
+- [x] AI chips beyond GPUs: TPUs, Trainium and custom silicon: Issue #68 (2026-12-06)
 - [ ] Export controls and the AI chip supply chain
 - [ ] Agent payments and agentic commerce: tokenised cards and approvals
 - [ ] Cost control for AI apps: budgets, caching and spend limits
