@@ -90,7 +90,7 @@ Rules for the daily run:
 - [x] Formal verification with AI: Lean proofs and verified code: Issue #67 (2026-12-05)
 - [x] AI chips beyond GPUs: TPUs, Trainium and custom silicon: Issue #68 (2026-12-06)
 - [x] Export controls and the AI chip supply chain: Issue #69 (2026-12-07)
-- [ ] Agent payments and agentic commerce: tokenised cards and approvals
+- [x] Agent payments and agentic commerce: tokenised cards and approvals: Issue #70 (2026-12-08)
 - [ ] Cost control for AI apps: budgets, caching and spend limits
 - [ ] Evaluating agents: long-horizon benchmarks and hidden verifiers
 
