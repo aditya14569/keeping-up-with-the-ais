@@ -92,7 +92,7 @@ Rules for the daily run:
 - [x] Export controls and the AI chip supply chain: Issue #69 (2026-12-07)
 - [x] Agent payments and agentic commerce: tokenised cards and approvals: Issue #70 (2026-12-08)
 - [x] Cost control for AI apps: budgets, caching and spend limits: Issue #71 (2026-12-09)
-- [ ] Evaluating agents: long-horizon benchmarks and hidden verifiers
+- [x] Evaluating agents: long-horizon benchmarks and hidden verifiers: Issue #72 (2026-12-10)
 
 ## Module 9: Shipping AI products and the wider ecosystem
 - [ ] Mixture-of-experts serving: experts, routing and why active parameters matter

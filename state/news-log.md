@@ -818,6 +818,17 @@ The daily run reads this before writing and skips anything already here, unless 
 2026-12-09 | 71 | nothing-ear-note-199-notetaking-earbuds | https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/
 2026-12-09 | 71 | openai-spend-limits-batch-litellm-budgets (in Learn) | https://developers.openai.com/api/docs/guides/spend-limits
 
+2026-12-10 | 72 | unit42-531-domains-index-md-fake-backup-skill-gitcopies-push-all-no-victims | https://letsdatascience.com/news/unit-42-finds-531-domains-targeting-ai-coding-agents-be6d802a
+2026-12-10 | 72 | google-gemini-agent-worldwide-minis-own-email-claude-opus-sonnet-openai-trial-dec14 | https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/
+2026-12-10 | 72 | nano-banana-3-layers-transparency-8k-svg-gemini-nano-banana-3-0.0336-0.3402-per-image | https://smartscope.blog/en/blog/nano-banana-3-rolling-out-gemini-december-8-2026/
+2026-12-10 | 72 | Update: chrome-edge-distrust-p256-ca-keys-mar-15-2027 | https://www.ghacks.net/2026/12/06/chrome-and-edge-will-stop-trusting-p-256-certificate-authorities-as-openai-and-anthropic-confirm-crypto-flaws/
+2026-12-10 | 72 | meta-muse-ember-1.1-0.07-0.35-free-to-dec15-aa-40.8 | https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half
+2026-12-10 | 72 | anthropic-async-tools-ga-messages-api-managed-agents-beta | https://claude.com/changelog/async-tools-keep-claude-working
+2026-12-10 | 72 | openai-dots-outbound-calls-test-small-group | https://9to5mac.com/2026/12/09/openai-is-testing-a-chatgpt-feature-for-people-who-avoid-phone-calls/
+2026-12-10 | 72 | broadcom-q4-fy26-35.4b-ai-22.3b-245pct-q1-ai-26b | https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026
+2026-12-10 | 72 | nvidia-10q-filed-probes-huang-1-dollar-salary-fy2028-eight-lawsuits | https://stockanalysis.com/news/nvidia-cuts-jensen-huang-salary-to-1/
+2026-12-10 | 72 | swe-bench-verified-metr-terminal-bench-aa-office-98pct-saturated (in Learn) | https://anthropic.com/engineering/demystifying-evals-for-ai-agents
+
 ## Open threads to follow up
 - Anthropic public S-1 / IPO pricing (reported target: marketing week of Nov 9, trading before Nov 26, $1.8-2T). Q3 revenue $16.8B, adjusted profit covered Issue #16; watch audited figures in S-1. Reuters Oct 15: some investors now weigh ~$1.5T (Issue #17).
 - Gemini 4 Argon: broadly available Oct 13 (Issue #15); intro API $2/$10 ends Nov 30, then $4/$20 from Dec 1; Indian availability/pricing in Gemini app; 'Carbon'/'Barium' successors (Business Insider); Antigravity access beyond Ultra.
@@ -1333,3 +1344,9 @@ The daily run reads this before writing and skips anything already here, unless 
 - Megaspeed (Issue #71): CBC/The Hill failed; NYT MSS report (aiweekly only, not printed); Shao extradition.
 - Not yet covered (seen Dec 8, digest only, PROVENANCE_REQUIRED): Nano Banana 3 in Gemini app; Meta Muse Ember 1.1 ($0.07/$0.35); Canva Cora; Roblox Build US; Formal $35M; Inco AI $45M; Overland AI $360M; Alpoge abc/Vojta claim; Reflection Beam 2 Base 839B; Hugging Face PQ SSH host-key rotation Dec 9 09:00 UTC; Bloomsbury £7.2M first Anthropic payment; Anthropic police notifications (Gizmodo, fetched, not printed); Slotkin AI plan; Cognition Devin Red Teaming.
 - Research note (Issue #71): no direct WebFetch; pages read via web-fetch subagents. add_repo tool not available; repo already present, checked out main at origin/main. Many digest-sourced URLs failed with PROVENANCE_REQUIRED; Anthropic prompt-caching docs also failed.
+- Unit 42 backup skill (Issue #72): Unit 42 primary note and The Hacker News not fetched (via Let's Data Science, CSA, i10x); any confirmed victim; gitcopies takedown.
+- Gemini agent/minis (Issue #72): blog.google posts and CNBC failed (via The Decoder, CellCog vendor summary); minis pricing; India availability; OpenAI model trial Dec 14.
+- Nano Banana 3 (Issue #72): blog.google, mlq, SiliconANGLE, Ars failed (via SmartScope, OrcaRouter reseller); GA vs rolling out; India limits.
+- P-256 (Issue #72): which CAs (Let's Encrypt?) affected; Microsoft root removal date; link to labs' findings unconfirmed.
+- Not yet covered (seen Dec 9, digest only): Canva Cora; QuickBooks in Claude GA; Niantic Spatial Vega; Adobe FY27 guide miss; UK CMA Meta WhatsApp agents probe; Fortra Cobalt Strike key revocation; Microsoft Patch Tuesday 1,329 CVEs / NemesIIS; OpenAI ChatGPT energy/water report; Anthropic social-science RCT; Valkai $1.5B; Mecka $126M; Amca $960M; Waymo-AMD; NDAA chip-export bills; CIA sharing intel with AI labs (WaPo).
+- Research note (Issue #72): no direct WebFetch; pages read via web-fetch subagents. add_repo tool not available; repo already present, checked out main at origin/main. URLs taken from digests failed with PROVENANCE_REQUIRED unless they also appeared in a WebSearch result.
