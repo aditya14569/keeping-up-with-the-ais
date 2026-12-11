@@ -95,7 +95,7 @@ Rules for the daily run:
 - [x] Evaluating agents: long-horizon benchmarks and hidden verifiers: Issue #72 (2026-12-10)
 
 ## Module 9: Shipping AI products and the wider ecosystem
-- [ ] Mixture-of-experts serving: experts, routing and why active parameters matter
+- [x] Mixture-of-experts serving: experts, routing and why active parameters matter: Issue #73 (2026-12-11)
 - [ ] Speculative decoding: draft models and multi-token prediction
 - [ ] Post-quantum cryptography for developers: ML-KEM, hybrids and crypto agility
 - [ ] Model routers and decision models: sending each task to the right model
