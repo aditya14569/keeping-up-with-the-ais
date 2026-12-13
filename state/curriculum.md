@@ -97,7 +97,7 @@ Rules for the daily run:
 ## Module 9: Shipping AI products and the wider ecosystem
 - [x] Mixture-of-experts serving: experts, routing and why active parameters matter: Issue #73 (2026-12-11)
 - [x] Speculative decoding: draft models and multi-token prediction: Issue #74 (2026-12-12)
-- [ ] Post-quantum cryptography for developers: ML-KEM, hybrids and crypto agility
+- [x] Post-quantum cryptography for developers: ML-KEM, hybrids and crypto agility: Issue #75 (2026-12-13)
 - [ ] Model routers and decision models: sending each task to the right model
 - [ ] Open-weight licences explained: Apache, Llama-style and custom terms
 - [ ] On-device AI: small models, NPUs and usage limits on phones
