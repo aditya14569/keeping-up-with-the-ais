@@ -98,7 +98,7 @@ Rules for the daily run:
 - [x] Mixture-of-experts serving: experts, routing and why active parameters matter: Issue #73 (2026-12-11)
 - [x] Speculative decoding: draft models and multi-token prediction: Issue #74 (2026-12-12)
 - [x] Post-quantum cryptography for developers: ML-KEM, hybrids and crypto agility: Issue #75 (2026-12-13)
-- [ ] Model routers and decision models: sending each task to the right model
+- [x] Model routers and decision models: sending each task to the right model: Issue #76 (2026-12-14)
 - [ ] Open-weight licences explained: Apache, Llama-style and custom terms
 - [ ] On-device AI: small models, NPUs and usage limits on phones
 - [ ] Guardrails as code: policy engines and automated reasoning for agents
