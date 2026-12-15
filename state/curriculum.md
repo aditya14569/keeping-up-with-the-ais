@@ -99,7 +99,7 @@ Rules for the daily run:
 - [x] Speculative decoding: draft models and multi-token prediction: Issue #74 (2026-12-12)
 - [x] Post-quantum cryptography for developers: ML-KEM, hybrids and crypto agility: Issue #75 (2026-12-13)
 - [x] Model routers and decision models: sending each task to the right model: Issue #76 (2026-12-14)
-- [ ] Open-weight licences explained: Apache, Llama-style and custom terms
+- [x] Open-weight licences explained: Apache, Llama-style and custom terms: Issue #77 (2026-12-15)
 - [ ] On-device AI: small models, NPUs and usage limits on phones
 - [ ] Guardrails as code: policy engines and automated reasoning for agents
 - [ ] Agent identity and permissions: scoped credentials and least privilege
