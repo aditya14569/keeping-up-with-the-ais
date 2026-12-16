@@ -100,7 +100,7 @@ Rules for the daily run:
 - [x] Post-quantum cryptography for developers: ML-KEM, hybrids and crypto agility: Issue #75 (2026-12-13)
 - [x] Model routers and decision models: sending each task to the right model: Issue #76 (2026-12-14)
 - [x] Open-weight licences explained: Apache, Llama-style and custom terms: Issue #77 (2026-12-15)
-- [ ] On-device AI: small models, NPUs and usage limits on phones
+- [x] On-device AI: small models, NPUs and usage limits on phones: Issue #78 (2026-12-16)
 - [ ] Guardrails as code: policy engines and automated reasoning for agents
 - [ ] Agent identity and permissions: scoped credentials and least privilege
 - [ ] Prompt caching deep dive: TTLs, cache breakpoints and cost maths
@@ -110,3 +110,20 @@ Rules for the daily run:
 - [ ] Distillation: teaching small models from big ones, and the rules around it
 - [ ] Watermarking and provenance for AI content: C2PA and SynthID
 - [ ] AI and publishers: licensing deals, attribution and answer engines
+
+## Module 10: Agents in the wild and what comes next
+- [ ] Real-time computer use: streaming video agents vs screenshot loops
+- [ ] Securing dev environments: exposed dev servers, agent logins and key rotation
+- [ ] Agent harness design: minimal shells vs rich toolsets
+- [ ] Sandboxing agents: containers, OS sandboxes, microVMs and egress proxies
+- [ ] Parallel tool calls and speculative tool execution
+- [ ] Hybrid inference: splitting work between device and cloud
+- [ ] Extreme quantisation: 1 to 3-bit models and quantisation-aware training
+- [ ] Phone-calling agents: telephony, consent and disclosure rules
+- [ ] Programmatic inference: models that write self-checking programs
+- [ ] AI hardware procurement: GPU rental, capacity blocks and neoclouds
+- [ ] CPUs for agents: why agent workloads need more than GPUs
+- [ ] Activation probes: cheap real-time safety monitors
+- [ ] AI-generated UI: widgets, artifacts and interfaces on demand
+- [ ] Reading a system card: what to look for and what's missing
+- [ ] AI regulation watch: model access rules, licensing and audits
