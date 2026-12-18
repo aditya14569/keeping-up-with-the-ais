@@ -102,7 +102,7 @@ Rules for the daily run:
 - [x] Open-weight licences explained: Apache, Llama-style and custom terms: Issue #77 (2026-12-15)
 - [x] On-device AI: small models, NPUs and usage limits on phones: Issue #78 (2026-12-16)
 - [x] Guardrails as code: policy engines and automated reasoning for agents: Issue #79 (2026-12-17)
-- [ ] Agent identity and permissions: scoped credentials and least privilege
+- [x] Agent identity and permissions: scoped credentials and least privilege: Issue #80 (2026-12-18)
 - [ ] Prompt caching deep dive: TTLs, cache breakpoints and cost maths
 - [ ] Long-context evaluation: needle tests, RULER and HELMET
 - [ ] AI for data analytics: text-to-SQL and semantic layers
