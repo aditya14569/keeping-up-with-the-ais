@@ -927,6 +927,19 @@ The daily run reads this before writing and skips anything already here, unless 
 2026-12-19 | 81 | google-embeddinggemma-biomedicine-open-under-200mb | https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/
 2026-12-19 | 81 | prompt-caching-anthropic-openai-gemini-multipliers-20k-prefix-50-calls (in Learn) | https://platform.claude.com/docs/en/build-with-claude/prompt-caching
 
+2026-12-20 | 82 | anthropic-next-opus-blocks-llm-pretraining-research-fallback-opus-5.5-6wk-delay-14day-wait-api-opt-in | https://english.alarabiya.net/business/technology/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research
+2026-12-20 | 82 | meta-muse-glimmer-1.5-dense-30b-apache-1m-context-aa-index-31-vs-17-tb4.1-34.8 | https://aiweekly.co/alerts/meta-opens-30b-muse-glimmer-15-under-apache-20-tops-open-weights-intelligence
+2026-12-20 | 82 | fake-github-fixes-codex-claude-code-issues-powershell-50-comments-36-accounts-45-repos | https://aiweekly.co/alerts/github-fixes-on-codex-claude-code-issues-push-powershell-malware
+2026-12-20 | 82 | claude-opus-5.5-bio-tag-refuses-blood-cell-code-hn-single-report | https://aiweekly.co/alerts/claude-opus-55-bio-tag-blocks-postdocs-blood-cell-code
+2026-12-20 | 82 | openai-codex-oversight-study-16x-design-decisions-unsure-43pct | https://aiweekly.co/alerts/openai-codex-design-decisions-up-16x-staff-unsure-43-of-time
+2026-12-20 | 82 | openai-etched-kernel-97pct-roofline-28h | https://aiweekly.co/alerts/openai-models-hit-97-roofline-on-etched-kernel-in-28-hours
+2026-12-20 | 82 | google-spannercg-code-graph-mcp-50pct-fewer-tokens | https://aiweekly.co/alerts/google-open-sources-spannercg-says-agents-use-50-fewer-tokens
+2026-12-20 | 82 | google-cogentic-math-proofs-six-fields-lean4 | https://aiweekly.co/alerts/googles-cogentic-claims-new-math-proofs-across-six-fields
+2026-12-20 | 82 | india-ncpcr-draft-ai-companions-off-13-15-comments-jan20 | https://aiweekly.co/ai-news-today
+2026-12-20 | 82 | neel-nanda-leaves-deepmind-for-metr | https://aiweekly.co/alerts/deepminds-nanda-resigns-for-metr-warns-of-ai-chernobyl
+2026-12-20 | 82 | servicenow-cve-2026-138442-cvss-9.3-exploited | https://aiweekly.co/alerts/servicenow-patches-critical-ai-platform-flaw-cites-limited-exploits
+2026-12-20 | 82 | long-context-eval-niah-ruler-helmet (in Learn) | https://github.com/nvidia/RULER
+
 ## Open threads to follow up
 - Anthropic public S-1 / IPO pricing (reported target: marketing week of Nov 9, trading before Nov 26, $1.8-2T). Q3 revenue $16.8B, adjusted profit covered Issue #16; watch audited figures in S-1. Reuters Oct 15: some investors now weigh ~$1.5T (Issue #17).
 - Gemini 4 Argon: broadly available Oct 13 (Issue #15); intro API $2/$10 ends Nov 30, then $4/$20 from Dec 1; Indian availability/pricing in Gemini app; 'Carbon'/'Barium' successors (Business Insider); Antigravity access beyond Ultra.
@@ -1508,3 +1521,7 @@ The daily run reads this before writing and skips anything already here, unless 
 - Claude Quick Write (Issue #81): Anthropic page and TechCrunch/Verge not fetched (via LDS, Quartz, Z Media); Free plan dictation conflict; Team/Enterprise timing; Yahoo failed.
 - Not yet covered (seen Dec 18, digest only): Perplexity for Engineering (CLI 60.2 on AA Coding Agent Index); Open WebUI flaw 0.9.0-0.12.3 fixed in 0.12.4; Microsoft and Amazon join White House AI pact; Trump-Xi chips remark; Anthropic $17B chip loan (Semafor); Muse Video 2 / Image 2 API; Ramp $3B at $78B; Mettle $335M India AI fund; India Army sovereign AI model Rs 50 crore (TOI); music labels challenge India OpenAI training ruling; Cohere North Code; HSBC blocks agents; Cloudflare bots three in five requests; Signal's Whittaker on OS agents; SAP NetWeaver CVE-2026-120017 KEV; FTC/DOJ reverse-acquihire notice rule; Google 'Just the Links' EFF extension.
 - Research note (Issue #81): add_repo tool not available; repo already present at origin/main. Pages read via web-fetch subagents. PROVENANCE_REQUIRED for digest-only URLs until surfaced by WebSearch. Failed: tech.yahoo (Claude voice), theindependentai (client errors). Partial: aiuniversejournal and agihunt (long pages, part summarised). Cache cost maths (20k prefix, 50 calls: 12.3% / 13.8% / 7.4%) run in sandbox.
+- Anthropic pretraining-research block (Issue #82): anthropic.com post, The Decoder, The Hindu, CNBC not fetched (permission/blocked); details via Al Arabiya (Reuters), ZeroHedge quotes, AI Weekly. Conflict: RL/kernel work "won't be blocked" (McCandlish via ZH) vs "also restricted" (AI Weekly). Watch: next Opus release date, API opt-in terms, MITnc licence (github.com/the-shop/mitnc), OpenAI/Google responses.
+- Meta Muse Glimmer 1.5 (Issue #82): official model card, VRAM needs, download location, independent long-context (RULER) results; Artificial Analysis / New Stack pages not fetched.
+- Fake GitHub fixes campaign (Issue #82): final payload identity; BleepingComputer original not fetched; GitHub takedowns.
+- Not yet covered (seen Dec 19, digests only): Lutnick chip location-tracking/kill-switch rule; BIS 47 entities incl. Megaspeed Indonesia; Nvidia GPU-renter tracking for clouds; Micron 86.7% margin; Anthropic market cap >$2T (CNBC); Anthropic Rattle language (AIM); Meta Muse Interests ad connector (Axios); fake Muse apps on App Store (THN); Pew 45% (US); Reuters youth jobs (Indian colleges IT hires -10-50%); Reliance $110B AI pledge; Truecaller-TaskGenie; Sarvam 87% of $399M Indian AI funding; Character.AI 48-AG sale conditions; FAA SMART whistleblower; Grok on CarPlay; Epoch distillation study.

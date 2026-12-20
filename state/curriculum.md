@@ -104,7 +104,7 @@ Rules for the daily run:
 - [x] Guardrails as code: policy engines and automated reasoning for agents: Issue #79 (2026-12-17)
 - [x] Agent identity and permissions: scoped credentials and least privilege: Issue #80 (2026-12-18)
 - [x] Prompt caching deep dive: TTLs, cache breakpoints and cost maths: Issue #81 (2026-12-19)
-- [ ] Long-context evaluation: needle tests, RULER and HELMET
+- [x] Long-context evaluation: needle tests, RULER and HELMET: Issue #82 (2026-12-20)
 - [ ] AI for data analytics: text-to-SQL and semantic layers
 - [ ] Synthetic data: generating training data and its pitfalls
 - [ ] Distillation: teaching small models from big ones, and the rules around it
