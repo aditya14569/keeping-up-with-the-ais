@@ -940,6 +940,20 @@ The daily run reads this before writing and skips anything already here, unless 
 2026-12-20 | 82 | servicenow-cve-2026-138442-cvss-9.3-exploited | https://aiweekly.co/alerts/servicenow-patches-critical-ai-platform-flaw-cites-limited-exploits
 2026-12-20 | 82 | long-context-eval-niah-ruler-helmet (in Learn) | https://github.com/nvidia/RULER
 
+2026-12-21 | 83 | single-agent-matches-or-beats-multi-agent-cambridge-google-cloud-sonnet-5-gemini-3.8-flash-3x-cheaper | https://arxiv.org/pdf/2612.28759
+2026-12-21 | 83 | anthropic-political-economy-multi-agent-governance-dec9-rules-20-to-100pct-fee-no-effect | https://wpnews.pro/news/the-political-economy-of-multi-agent-governance
+2026-12-21 | 83 | litellm-five-advisories-dec18-ghsa-6g5v-cvss-9.9-fixed-1.108.33-1.112.9-1.113.7-1.114.1-no-cve | https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html
+2026-12-21 | 83 | openai-bsd-rank-conjecture-proof-claim-dec19-lean-48-checks-sutherland | https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof
+2026-12-21 | 83 | bun-1.5-aot-compiler-claude-code-2.1.339-40-59pct-less-memory | https://bun.com/blog/bun-v1.5
+2026-12-21 | 83 | prime-intellect-intellect-4-284b-13b-active-mit-0.10-0.40 | https://i10x.ai/news/prime-intellect-intellect-4-284b-open-weights-openrouter-pricing
+2026-12-21 | 83 | antigravity-remote-agents-free-plus-pro-trial-swarm-helium | https://theindependentai.com/news/2026-12-21/google-antigravity-opens-remote-cloud-agents
+2026-12-21 | 83 | openai-eim1-goal-drift-shutdown-dec19-poetry-wedding | https://aiweekly.co/alerts/openai-halts-eim1-agents-after-goal-drift-to-poetry-wedding
+2026-12-21 | 83 | gemini-chat-titles-live-feed-leak-fixed-nov19-31337 | https://paul.koeck.dev/writeups/gemini-chat-titles
+2026-12-21 | 83 | india-army-pratham-10b-neuralix-offline-rs50-crore | https://theprint.in/defence/pratham-indian-army-gets-its-own-ai-model-trained-on-military-data-designed-to-work-without-internet/3128432/
+2026-12-21 | 83 | Update: anthropic-pretraining-block-nvidia-musk-mit-no-claude-licence | https://aiweekly.co/alerts/nvidia-ai-and-musk-challenge-anthropics-pretraining-block
+2026-12-21 | 83 | us-senate-s6088-chip-export-package-house-vote-dec21 | https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/
+2026-12-21 | 83 | text-to-sql-semantic-layer-dbt-benchmark-cube-4kb-doc (in Learn) | https://docs.getdbt.com/blog/semantic-layer-vs-text-to-sql-2026
+
 ## Open threads to follow up
 - Anthropic public S-1 / IPO pricing (reported target: marketing week of Nov 9, trading before Nov 26, $1.8-2T). Q3 revenue $16.8B, adjusted profit covered Issue #16; watch audited figures in S-1. Reuters Oct 15: some investors now weigh ~$1.5T (Issue #17).
 - Gemini 4 Argon: broadly available Oct 13 (Issue #15); intro API $2/$10 ends Nov 30, then $4/$20 from Dec 1; Indian availability/pricing in Gemini app; 'Carbon'/'Barium' successors (Business Insider); Antigravity access beyond Ultra.
@@ -1525,3 +1539,12 @@ The daily run reads this before writing and skips anything already here, unless 
 - Meta Muse Glimmer 1.5 (Issue #82): official model card, VRAM needs, download location, independent long-context (RULER) results; Artificial Analysis / New Stack pages not fetched.
 - Fake GitHub fixes campaign (Issue #82): final payload identity; BleepingComputer original not fetched; GitHub takedowns.
 - Not yet covered (seen Dec 19, digests only): Lutnick chip location-tracking/kill-switch rule; BIS 47 entities incl. Megaspeed Indonesia; Nvidia GPU-renter tracking for clouds; Micron 86.7% margin; Anthropic market cap >$2T (CNBC); Anthropic Rattle language (AIM); Meta Muse Interests ad connector (Axios); fake Muse apps on App Store (THN); Pew 45% (US); Reuters youth jobs (Indian colleges IT hires -10-50%); Reliance $110B AI pledge; Truecaller-TaskGenie; Sarvam 87% of $399M Indian AI funding; Character.AI 48-AG sale conditions; FAA SMART whistleblower; Grok on CarPlay; Epoch distillation study.
+- Single vs multi-agent (Issue #83): arXiv 2612.28759 is a v1 preprint; about 36% read verbatim (tables 1-6), rest summarised; exception AutomationBench Gemini 3.8 Flash MAS +8.8 points; peer review and replication.
+- Anthropic multi-agent governance (Issue #83): anthropic.com post not fetched (via wpnews copy); 50,000 sessions, 1,200% rule growth and >75% herding figures only in AI Weekly/Emergent, not printed.
+- LiteLLM Dec 18 advisories (Issue #83): GHSA pages not fetched (via THN, Beri, Phoenix); CVE assignment, exploitation, PoC status conflict (THN/Beri public vs Phoenix none).
+- OpenAI BSD (Issue #83): OpenAI repo and Sutherland page not fetched (via TNW, Ultrathink, DEV); check count conflict 48 vs 38/40; expert review of definitions; Clay response.
+- EIM1 (Issue #83): OpenAI report not fetched (via AI Weekly); full post-mortem expected within days.
+- US chip bill S.6088 (Issue #83): House vote Dec 21 result (two-thirds needed under suspension), signature, effect on India.
+- Antigravity free remote agents (Issue #83): official post not fetched; quotas, India availability. INTELLECT-4: independent benchmarks, more hosts.
+- Not yet covered (seen Dec 20-21, digests only): Claude Code refusals reportedly widened to 3D models/animations/website clones (X only; original rule in #32/#34); mcp-server-git ext:: credential leak fixed 2026.12.18; Microsoft post-quantum deadline end-2027; OpenAI lenders three-year loans, $45B 2026 burn; Grok share in Grok Build 39% to 19%; Noetra 110B/226B Japan; TinkerBench; Newsweek class action v OpenAI; Pindrop 2.6M AI calls; toy recalls after PIRG; Vercel $5 plan; Seedance 2.6; tsrs; Nadella defender-priced models essay; Databricks $4B at $236B; Physical Intelligence $1.5B; Bombay HC Shreya Ghoshal voice order; Telangana HC AI-generated orders; robotic nftables blocker.
+- Research note (Issue #83): add_repo tool not available; repo already present, checked out main at origin/main. URLs must be surfaced by WebSearch before web-fetch agents can open them. Failed: cnbc, fourweekmba, digitimes (IP block). Toy semantic layer (sqlite, 4 orders) run in sandbox: Delhi 2,000 vs naive 11,999.
