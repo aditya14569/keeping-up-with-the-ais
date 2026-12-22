@@ -106,7 +106,7 @@ Rules for the daily run:
 - [x] Prompt caching deep dive: TTLs, cache breakpoints and cost maths: Issue #81 (2026-12-19)
 - [x] Long-context evaluation: needle tests, RULER and HELMET: Issue #82 (2026-12-20)
 - [x] AI for data analytics: text-to-SQL and semantic layers: Issue #83 (2026-12-21)
-- [ ] Synthetic data: generating training data and its pitfalls
+- [x] Synthetic data: generating training data and its pitfalls: Issue #84 (2026-12-22)
 - [ ] Distillation: teaching small models from big ones, and the rules around it
 - [ ] Watermarking and provenance for AI content: C2PA and SynthID
 - [ ] AI and publishers: licensing deals, attribution and answer engines
