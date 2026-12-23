@@ -107,7 +107,7 @@ Rules for the daily run:
 - [x] Long-context evaluation: needle tests, RULER and HELMET: Issue #82 (2026-12-20)
 - [x] AI for data analytics: text-to-SQL and semantic layers: Issue #83 (2026-12-21)
 - [x] Synthetic data: generating training data and its pitfalls: Issue #84 (2026-12-22)
-- [ ] Distillation: teaching small models from big ones, and the rules around it
+- [x] Distillation: teaching small models from big ones, and the rules around it: Issue #85 (2026-12-23)
 - [ ] Watermarking and provenance for AI content: C2PA and SynthID
 - [ ] AI and publishers: licensing deals, attribution and answer engines
 
