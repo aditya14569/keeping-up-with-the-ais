@@ -108,7 +108,7 @@ Rules for the daily run:
 - [x] AI for data analytics: text-to-SQL and semantic layers: Issue #83 (2026-12-21)
 - [x] Synthetic data: generating training data and its pitfalls: Issue #84 (2026-12-22)
 - [x] Distillation: teaching small models from big ones, and the rules around it: Issue #85 (2026-12-23)
-- [ ] Watermarking and provenance for AI content: C2PA and SynthID
+- [x] Watermarking and provenance for AI content: C2PA and SynthID: Issue #86 (2026-12-24)
 - [ ] AI and publishers: licensing deals, attribution and answer engines
 
 ## Module 10: Agents in the wild and what comes next
