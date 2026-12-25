@@ -109,7 +109,7 @@ Rules for the daily run:
 - [x] Synthetic data: generating training data and its pitfalls: Issue #84 (2026-12-22)
 - [x] Distillation: teaching small models from big ones, and the rules around it: Issue #85 (2026-12-23)
 - [x] Watermarking and provenance for AI content: C2PA and SynthID: Issue #86 (2026-12-24)
-- [ ] AI and publishers: licensing deals, attribution and answer engines
+- [x] AI and publishers: licensing deals, attribution and answer engines: Issue #87 (2026-12-25)
 
 ## Module 10: Agents in the wild and what comes next
 - [ ] Real-time computer use: streaming video agents vs screenshot loops
