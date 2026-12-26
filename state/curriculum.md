@@ -112,7 +112,7 @@ Rules for the daily run:
 - [x] AI and publishers: licensing deals, attribution and answer engines: Issue #87 (2026-12-25)
 
 ## Module 10: Agents in the wild and what comes next
-- [ ] Real-time computer use: streaming video agents vs screenshot loops
+- [x] Real-time computer use: streaming video agents vs screenshot loops: Issue #88 (2026-12-26)
 - [ ] Securing dev environments: exposed dev servers, agent logins and key rotation
 - [ ] Agent harness design: minimal shells vs rich toolsets
 - [ ] Sandboxing agents: containers, OS sandboxes, microVMs and egress proxies
