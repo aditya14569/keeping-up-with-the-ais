@@ -114,7 +114,7 @@ Rules for the daily run:
 ## Module 10: Agents in the wild and what comes next
 - [x] Real-time computer use: streaming video agents vs screenshot loops: Issue #88 (2026-12-26)
 - [x] Securing dev environments: exposed dev servers, agent logins and key rotation: Issue #89 (2026-12-27)
-- [ ] Agent harness design: minimal shells vs rich toolsets
+- [x] Agent harness design: minimal shells vs rich toolsets: Issue #91 (2026-12-29)
 - [x] Sandboxing agents: containers, OS sandboxes, microVMs and egress proxies: Issue #90 (2026-12-28)
 - [ ] Parallel tool calls and speculative tool execution
 - [ ] Hybrid inference: splitting work between device and cloud
