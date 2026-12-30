@@ -116,7 +116,7 @@ Rules for the daily run:
 - [x] Securing dev environments: exposed dev servers, agent logins and key rotation: Issue #89 (2026-12-27)
 - [x] Agent harness design: minimal shells vs rich toolsets: Issue #91 (2026-12-29)
 - [x] Sandboxing agents: containers, OS sandboxes, microVMs and egress proxies: Issue #90 (2026-12-28)
-- [ ] Parallel tool calls and speculative tool execution
+- [x] Parallel tool calls and speculative tool execution: Issue #92 (2026-12-30)
 - [ ] Hybrid inference: splitting work between device and cloud
 - [ ] Extreme quantisation: 1 to 3-bit models and quantisation-aware training
 - [ ] Phone-calling agents: telephony, consent and disclosure rules
