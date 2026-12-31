@@ -117,7 +117,7 @@ Rules for the daily run:
 - [x] Agent harness design: minimal shells vs rich toolsets: Issue #91 (2026-12-29)
 - [x] Sandboxing agents: containers, OS sandboxes, microVMs and egress proxies: Issue #90 (2026-12-28)
 - [x] Parallel tool calls and speculative tool execution: Issue #92 (2026-12-30)
-- [ ] Hybrid inference: splitting work between device and cloud
+- [x] Hybrid inference: splitting work between device and cloud: Issue #93 (2026-12-31)
 - [ ] Extreme quantisation: 1 to 3-bit models and quantisation-aware training
 - [ ] Phone-calling agents: telephony, consent and disclosure rules
 - [ ] Programmatic inference: models that write self-checking programs
