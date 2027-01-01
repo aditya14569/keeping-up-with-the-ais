@@ -118,7 +118,7 @@ Rules for the daily run:
 - [x] Sandboxing agents: containers, OS sandboxes, microVMs and egress proxies: Issue #90 (2026-12-28)
 - [x] Parallel tool calls and speculative tool execution: Issue #92 (2026-12-30)
 - [x] Hybrid inference: splitting work between device and cloud: Issue #93 (2026-12-31)
-- [ ] Extreme quantisation: 1 to 3-bit models and quantisation-aware training
+- [x] Extreme quantisation: 1 to 3-bit models and quantisation-aware training: Issue #94 (2027-01-01)
 - [ ] Phone-calling agents: telephony, consent and disclosure rules
 - [ ] Programmatic inference: models that write self-checking programs
 - [ ] AI hardware procurement: GPU rental, capacity blocks and neoclouds
@@ -127,3 +127,20 @@ Rules for the daily run:
 - [ ] AI-generated UI: widgets, artifacts and interfaces on demand
 - [ ] Reading a system card: what to look for and what's missing
 - [ ] AI regulation watch: model access rules, licensing and audits
+
+## Module 11: Building for 2027
+- [ ] Agent authorisation records: proving what a user approved
+- [ ] Desktop app telemetry and consent: what apps may check on your machine
+- [ ] Export controls for developers: cloud access, chip tiers and compliance basics
+- [ ] Frontier safety frameworks: what labs publish under SB 53 and RAISE
+- [ ] Mixture-of-experts serving: experts, routing and memory offload
+- [ ] KV cache compression: paging, quantised caches and eviction
+- [ ] AI vulnerability hunting: how agents find and exploit bugs
+- [ ] Calibrated models: probability outputs and decision thresholds
+- [ ] Speech models in apps: streaming ASR, TTS and full-duplex voice
+- [ ] Model extraction and API abuse: detection and rate limits
+- [ ] Evaluating agents on real tasks: harnesses, rubrics and cost per task
+- [ ] Data residency and retention: choosing regions and ZDR for AI APIs
+- [ ] Music and audio generation: rights, watermarking and APIs
+- [ ] Small models for classification: when an LLM is overkill
+- [ ] Open-weight model security: poisoned weights and safe loading
