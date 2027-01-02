@@ -119,7 +119,7 @@ Rules for the daily run:
 - [x] Parallel tool calls and speculative tool execution: Issue #92 (2026-12-30)
 - [x] Hybrid inference: splitting work between device and cloud: Issue #93 (2026-12-31)
 - [x] Extreme quantisation: 1 to 3-bit models and quantisation-aware training: Issue #94 (2027-01-01)
-- [ ] Phone-calling agents: telephony, consent and disclosure rules
+- [x] Phone-calling agents: telephony, consent and disclosure rules: Issue #95 (2027-01-02)
 - [ ] Programmatic inference: models that write self-checking programs
 - [ ] AI hardware procurement: GPU rental, capacity blocks and neoclouds
 - [ ] CPUs for agents: why agent workloads need more than GPUs
